@@ -1,0 +1,39 @@
+# dependencies and builds
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# test and screenshot output
+smoke-out/
+coverage/
+
+# Blender: caches, fast builds, probes and source files (the shipped avatar is public/avatar)
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+blender/out-fast/
+blender/*-female.json
+blender/*-male.json
+# written by build_avatar.py for textures.py (regenerated on every full build)
+blender/*.png
+blender/chest_map.json
+blender/face_map.json
+
+# local tools and secrets
+.env
+.env.*
+.claude/
+.impeccable/
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?

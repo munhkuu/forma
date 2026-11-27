@@ -1,0 +1,216 @@
+{
+ "sex": "female",
+ "base": {
+  "height": 1.5807471238076687,
+  "ground": -0.031110044568777084,
+  "chest": 0.8431006837421176,
+  "waist": 0.5775497519754852,
+  "hips": 0.9295299921950471,
+  "chestZ": 1.1540459084014099,
+  "waistZ": 1.0274856304749846,
+  "hipsZ": 0.8009118760625522
+ },
+ "keys": {
+  "weight+": {
+   "height": 9.313225746154785e-09,
+   "ground": -9.313225746154785e-09,
+   "chest": 0.06149245571011952,
+   "waist": 0.06550265377652698,
+   "hips": 0.09557403434019607
+  },
+  "weight-": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": -0.02156187911411489,
+   "waist": -0.0486141336763013,
+   "hips": -0.062373688317682086
+  },
+  "shoulders+": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": 0.004421249190320498,
+   "waist": 0.0,
+   "hips": 0.0
+  },
+  "shoulders-": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": -0.005818985898881968,
+   "waist": 0.0,
+   "hips": 0.0
+  },
+  "chest+": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": 0.11706354613778458,
+   "waist": 0.030186447320536103,
+   "hips": 0.0
+  },
+  "chest-": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": -0.08616757912274164,
+   "waist": -0.0072441417813280395,
+   "hips": 0.0
+  },
+  "waist+": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": 0.002194616099222002,
+   "waist": 0.09262060169648878,
+   "hips": 0.0
+  },
+  "waist-": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": -0.0020455404605329575,
+   "waist": -0.07311074732510614,
+   "hips": 0.0
+  },
+  "hips+": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": 0.0,
+   "waist": 0.038722004032310076,
+   "hips": 0.1617556306899508
+  },
+  "hips-": {
+   "height": 0.0,
+   "ground": 0.0,
+   "chest": 0.0,
+   "waist": -0.03214467994013748,
+   "hips": -0.10371170875309998
+  },
+  "asian+": {
+   "height": -0.05115966685116291,
+   "ground": 0.0011288393288850784,
+   "chest": -0.023588187098530278,
+   "waist": -0.02021182873741323,
+   "hips": -0.03240597637065945
+  }
+ },
+ "garments": {
+  "tee": {
+   "built": 0.05443625527974261
+  },
+  "longsleeve": {
+   "built": 0.042631355955338956
+  },
+  "sweater": {
+   "built": 0.07380731111690242
+  },
+  "hoodie": {
+   "built": 0.11393964087661834
+  },
+  "jacket": {
+   "built": 0.07577355727729862
+  },
+  "jeans": {
+   "built": 0.048584907282644196
+  },
+  "trousers": {
+   "built": 0.05009117284265774
+  },
+  "shorts": {
+   "built": 0.04987161558734343
+  },
+  "leggings": {
+   "built": 0.04091878630569501
+  },
+  "skirt": {
+   "built": 0.06266971503502694
+  },
+  "slipdress": {
+   "built": 0.043254856839256006
+  },
+  "knitdress": {
+   "built": 0.04503225183151405
+  },
+  "sportsbra": {
+   "built": 0.03703717534530293
+  },
+  "swimsuit": {
+   "built": 0.026940433568076516
+  }
+ },
+ "cover": [
+  "under_briefs",
+  "under_base",
+  "tee",
+  "longsleeve",
+  "sweater",
+  "hoodie",
+  "jacket",
+  "jeans",
+  "trousers",
+  "shorts",
+  "leggings",
+  "skirt",
+  "slipdress",
+  "knitdress",
+  "under_bra",
+  "sportsbra",
+  "swimsuit",
+  "shoes_sneakers",
+  "shoes_boots"
+ ],
+ "lift": {
+  "shoes_sneakers": 0.009891446679830551,
+  "shoes_boots": 0.017316784709692
+ },
+ "bones": [
+  "Root",
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "index_01_l",
+  "index_02_l",
+  "index_03_l",
+  "middle_01_l",
+  "middle_02_l",
+  "middle_03_l",
+  "pinky_01_l",
+  "pinky_02_l",
+  "pinky_03_l",
+  "ring_01_l",
+  "ring_02_l",
+  "ring_03_l",
+  "thumb_01_l",
+  "thumb_02_l",
+  "thumb_03_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "index_01_r",
+  "index_02_r",
+  "index_03_r",
+  "middle_01_r",
+  "middle_02_r",
+  "middle_03_r",
+  "pinky_01_r",
+  "pinky_02_r",
+  "pinky_03_r",
+  "ring_01_r",
+  "ring_02_r",
+  "ring_03_r",
+  "thumb_01_r",
+  "thumb_02_r",
+  "thumb_03_r",
+  "neck_01",
+  "head",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ]
+}
